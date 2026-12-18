@@ -1,1 +1,7 @@
 /* css styles */
+
+main p,
+main li {
+  text-align: justify;
+  hyphens: auto;
+}
