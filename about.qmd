@@ -1,18 +1,15 @@
 ---
 title: "About"
-image: profile.jpg
+image: ProfilePic_BR.jpg
 about:
   template: jolla
   links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
-    - icon: github
-      text: Github
-      href: https://github.com
+      href: https://www.linkedin.com/in/beno%C3%AEt-reynier/
+    - icon: google
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=BF8dOToAAAAJ&hl=fr&oi=ao
 
 ---
 

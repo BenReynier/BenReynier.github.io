@@ -1,15 +1,27 @@
 ---
 title: "Light-Matter Interactions at the Nanoscale"
 listing:
-  contents: posts
+  contents:
+    - "posts/*/index.ipynb"
+    - "posts/*/index.qmd"
   feed: true
   sort: "date desc"
   type: default
-  categories: true
+  categories: false
   sort-ui: false
   filter-ui: false
 page-layout: full
-title-block-banner: true
+title-block-banner: SNOM_banner.jpg
+title-block-banner-color: white
 ---
 
-
+```{=html}
+<style>
+#title-block-header .quarto-title-banner {
+  padding-top: 9rem;
+  padding-bottom: 9rem;
+  background-size: cover;
+  background-position: center 25%;
+}
+</style>
+```

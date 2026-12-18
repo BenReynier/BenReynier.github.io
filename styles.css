@@ -5,3 +5,18 @@ main li {
   text-align: justify;
   hyphens: auto;
 }
+
+.animation {
+  display: block;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.animation img {
+  width: 100%;
+  height: auto;
+}
+
+.quarto-listing p {
+  text-align: left;
+}
